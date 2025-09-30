@@ -1,1 +1,1 @@
-Welcome to the workshop wiki!
+Welcome to the wiki of your project!

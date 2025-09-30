@@ -10,7 +10,7 @@ We will use these milestones and issue for the second part of this workshop next
 
 This milestone focuses on setting up the initial project structure, including a FastAPI backend with a health check endpoint, basic tests, CI/CD integration, and Docker support.
 
-### Issue 1 (Feature Request) - Initial FastAPI App - (Michael)
+### Issue 1 (Feature Request) - Initial FastAPI App
 **Summary:** Create initial FastAPI app with a single /health endpoint for uptime checks.
 
 **Motivation / Rationale:** Establishes an executable service anchor for CI, tests, future UI integration.
@@ -20,7 +20,7 @@ This milestone focuses on setting up the initial project structure, including a 
 - [ ] `/health` returns {"status":"ok"}. No extra routes.
 - [ ] Service runs `uvicorn app.main:app` and curl returns expected JSON.
 
-### Issue 2 (Task) - Add first tests - (Michael)
+### Issue 2 (Task) - Add first tests
 
 **Objective:** Add pytest ensuring `/health` returns 200 + exact JSON.
 
@@ -31,7 +31,7 @@ This milestone focuses on setting up the initial project structure, including a 
 
 **Acceptance Criteria:** Test passes locally; fails if contract changes.
 
-### Issue 3 (Task) - Introduce CI and Docker - (Michael)
+### Issue 3 (Task) - Introduce CI and Docker
 
 **Objective:** Introduce CI workflow and Dockerfile for baseline.
 
@@ -44,7 +44,7 @@ This milestone focuses on setting up the initial project structure, including a 
 - [ ] CI passes on PR
 - [ ] Docker image builds successfully
 
-### Issue 4 (Feature Request) - Add NiceGUI Shell - (Santosh)
+### Issue 4 (Feature Request) - Add NiceGUI Shell
 
 **Summary:** Add NiceGUI shell with the website title and subtitle at root page.
 
@@ -56,7 +56,7 @@ This milestone focuses on setting up the initial project structure, including a 
 
 This milestone focuses on implementing the core functionality of calculating the average of user-provided numeric tokens.
 
-### Issue 5 (Feature Request) - Average Calculation Form - (Michael)
+### Issue 5 (Feature Request) - Average Calculation Form
 
 **Summary:** Add form for users to input comma/space separated numeric tokens, compute average.
 
